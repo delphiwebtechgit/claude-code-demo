@@ -1,0 +1,4 @@
+/* Alternate section backgrounds for visual rhythm */
+#projects { background: var(--color-bg); }
+#skills   { background: rgba(22, 27, 34, 0.6); }
+#contact  { background: var(--color-bg); }

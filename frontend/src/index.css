@@ -1,0 +1,102 @@
+:root[data-theme="dark"] {
+  --color-bg:             #0d1117;
+  --color-surface:        #161b22;
+  --color-border:         #30363d;
+  --color-accent:         #58a6ff;
+  --color-accent-dim:     #1f6feb;
+  --color-text-primary:   #e6edf3;
+  --color-text-secondary: #8b949e;
+  --color-success:        #3fb950;
+  --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.5);
+  --navbar-blur-bg:       rgba(13, 17, 23, 0.85);
+}
+
+:root[data-theme="light"] {
+  --color-bg:             #ffffff;
+  --color-surface:        #f6f8fa;
+  --color-border:         #d0d7de;
+  --color-accent:         #0969da;
+  --color-accent-dim:     #0550ae;
+  --color-text-primary:   #1f2328;
+  --color-text-secondary: #656d76;
+  --color-success:        #1a7f37;
+  --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.08);
+  --navbar-blur-bg:       rgba(255, 255, 255, 0.85);
+}
+
+:root {
+  --font-sans: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --max-width: 1100px;
+  --section-gap: 6rem;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Shared section layout */
+.section {
+  padding: var(--section-gap) 1.5rem;
+}
+
+.section__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.section__inner--narrow {
+  max-width: 700px;
+}
+
+.section__error {
+  color: #f85149;
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.9rem;
+}
+
+/* Scroll-reveal animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}

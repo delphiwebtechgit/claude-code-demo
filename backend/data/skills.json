@@ -1,0 +1,28 @@
+{
+  "categories": [
+    {
+      "name": "Languages",
+      "skills": ["JavaScript", "SQL"]
+    },
+    {
+      "name": "Backend",
+      "skills": ["Node.js", "Express.js", "REST APIs", "Next.js"]
+    },
+    {
+      "name": "Zoho Platform",
+      "skills": ["Zoho Creator", "Zoho Analytics", "Zoho CRM"]
+    },
+    {
+      "name": "AI & Automation",
+      "skills": ["Agentic AI Systems", "AI Automation", "Workflow Integration"]
+    },
+    {
+      "name": "Databases",
+      "skills": ["PostgreSQL", "MySQL", "MongoDB"]
+    },
+    {
+      "name": "DevOps & Tools",
+      "skills": ["GitHub", "Jira", "Cloud Deployment", "Docker"]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "AI-Powered CRM Automation Suite",
+    "description": "Automated lead management and sales pipeline system built on Zoho CRM with custom AI-driven scoring, REST API integrations, and real-time workflow triggers that reduced manual data entry by 70%.",
+    "techStack": ["Zoho CRM", "Node.js", "REST APIs", "AI Automation", "PostgreSQL"],
+    "liveUrl": "",
+    "repoUrl": "",
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "title": "Business Analytics Dashboard",
+    "description": "Custom analytics platform built with Zoho Analytics and a Node.js data pipeline. Aggregates data from multiple business sources into real-time KPI dashboards with automated reporting.",
+    "techStack": ["Zoho Analytics", "Node.js", "MySQL", "Express.js", "REST APIs"],
+    "liveUrl": "",
+    "repoUrl": "",
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "title": "Agentic AI Workflow Engine",
+    "description": "An AI agent orchestration platform that automates multi-step business workflows — from document processing to approval chains — using Node.js, LLM integrations, and Zoho Creator as the process layer.",
+    "techStack": ["Agentic AI Systems", "Node.js", "Zoho Creator", "MongoDB", "Docker"],
+    "liveUrl": "",
+    "repoUrl": "",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": 4,
+    "title": "Next.js Business Management System",
+    "description": "Full-stack business management web app with role-based access control, inventory tracking, invoicing, and audit logs. Built with Next.js on the frontend and Express.js + PostgreSQL on the backend.",
+    "techStack": ["Next.js", "Express.js", "PostgreSQL", "JavaScript", "Docker"],
+    "liveUrl": "",
+    "repoUrl": "",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": 5,
+    "title": "Zoho Creator Custom App",
+    "description": "A bespoke field-service management application built on Zoho Creator with custom Deluge scripting, GPS-based job scheduling, mobile-friendly forms, and automated PDF report generation.",
+    "techStack": ["Zoho Creator", "Deluge", "REST APIs", "Workflow Integration"],
+    "liveUrl": "",
+    "repoUrl": "",
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": 6,
+    "title": "REST API Integration Platform",
+    "description": "A middleware service that connects disparate business tools — ERP, HRMS, and CRM — via a unified REST API layer with retry logic, rate limiting, webhook support, and a monitoring dashboard.",
+    "techStack": ["Node.js", "Express.js", "MongoDB", "REST APIs", "GitHub Actions"],
+    "liveUrl": "",
+    "repoUrl": "",
+    "featured": false,
+    "status": "wip"
+  }
+]
